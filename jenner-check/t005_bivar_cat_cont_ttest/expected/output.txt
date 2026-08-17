@@ -1,0 +1,269 @@
+                                     BIVARIATE ANALYSIS OF SEX AND HEIGHT FOR TEST1
+                                             RELATION BETWEEN HEIGHT AND SEX
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Height Height in inches
+
+                              N                                                                                                                                                                  CL for Mean    CL for Mean
+        Gender              Obs              N         N Miss        Minimum  Lower Quartile         Median           Mean  Upper Quartile        Maximum  Quartile Range  Coeff of Variation      Lower 95%      Upper 95%
+        -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        F                     9              9              0          52.50           55.50          60.50          58.90           62.00          64.00            6.50                7.63          55.45          62.35
+        M                    10             10              0          55.80           59.30          64.25          63.50           67.20          70.50            7.90                7.44          60.12          66.88
+        -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                   T-test - Road map:
+
+Null hypothesis: There is no difference in means                                                                             
+Assumptions:                                                                                                                 
+1.Sample distribution must be normal:                                                                                        
+e.g:Shapiro (null hypothesis: sample has a normal distribution)                                                              
+CLT :                                                                                                                        
+    a.If it looks normal and each group have more than 30 observations                                                       
+    b.If moderately skewed, each group must have more than 100 observations                                                  
+2.Groups are independent of one another.                                                                                     
+3.There are no major outliers.                                                                                               
+4.A check for unequal variances will help determine which version of an independent samples t-test is most appropriate:      
+(e.g:Levene's test, null hypothesis: equal variances)                                                                        
+    a.If variances are equal, then a pooled t-test is appropriate                                                            
+    b.If variances are unequal, then a Satterthwaite (also known as Welch's) t-test is appropriate
+                                     THIS IS FOR NORMALITY CHECK OF HEIGHT AND SEX
+
+Null hypothesis: sample has a normal distribution                                                                                           
+CLT :                                                                                                                                       
+    a.If it looks normal and each group have more than 30 observations                                                                      
+    b.If moderately skewed, each group must have more than 100 observations                                                                 
+	*rule of thumb: If skewness is between -1 and -0.5 or between 0.5 and 1, the distribution is moderately skewed.                            
+	*if the sample size is over 2000, the Kolmgorov test should be used. If the sample size is less than 2000, the Shapiro test is better.
+                        Gender=F
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Height  (Height in inches)
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                       58.900000    Sum Observations          530.100000
+Std Deviation               4.493607    Variance                   20.192500
+Skewness                   -0.363292    Kurtosis                   -1.642310
+Uncorrected SS          31384.430000    Corrected SS              161.540000
+Coeff Variation             7.629213    Std Error Mean              1.497869
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      58.900000  Std Deviation   4.493607
+Median    60.500000  Variance       20.192500
+Mode              .  Range          11.500000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      52.500000
+1%          52.500000
+5%          52.500000
+10%         52.500000
+25% Q1      55.500000
+50% Median  60.500000
+75% Q3      62.000000
+90%         64.000000
+95%         64.000000
+99%         64.000000
+100% Max    64.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+52.500000         9  60.500000         3
+53.000000         2  61.800000         7
+55.500000         8  62.000000         6
+57.000000         4  63.800000         1
+60.500000         3  64.000000         5
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.893873189  0.21858503
+Kolmogorov-Smirnov  0.194658277  0.82336998
+Anderson-Darling    0.399681309      0.15
+Cramer-von Mises    0.063829182  0.802519092
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.32253    Pr > |t|    <.0001
+                                    Sign           M       4.5    Pr >= |M|   0.0039
+                                    Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                        Gender=M
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Height  (Height in inches)
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       63.500000    Sum Observations          635.000000
+Std Deviation               4.721817    Variance                   22.295556
+Skewness                   -0.210440    Kurtosis                   -1.031807
+Uncorrected SS          40523.160000    Corrected SS              200.660000
+Coeff Variation             7.435932    Std Error Mean              1.493170
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      63.500000  Std Deviation   4.721817
+Median    64.250000  Variance       22.295556
+Mode              .  Range          14.700000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      55.800000
+1%          55.800000
+5%          55.800000
+10%         57.150000
+25% Q1      59.300000
+50% Median  64.250000
+75% Q3      67.200000
+90%         69.250000
+95%         70.500000
+99%         70.500000
+100% Max    70.500000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+55.800000         5  65.500000         4
+58.500000         2  66.000000        10
+59.300000         7  67.200000         8
+61.200000         1  68.000000         3
+63.000000         9  70.500000         6
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.968671713  0.878263707
+Kolmogorov-Smirnov  0.164058735  0.912122517
+Anderson-Darling    0.191377123      0.15
+Cramer-von Mises    0.031348914  0.977443898
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  42.52698    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+                                      THIS IS FOR VARIANCE CHECK OF HEIGHT AND SEX
+                                                     Levene's test
+
+Null hypothesis: equal variances                                                                                             
+   a.If variances are equal, then a pooled t-test is appropriate                                                             
+   b.If variances are unequal, then a Satterthwaite (also known as Welch's) t-test is appropriate
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+Sex              2  F M     
+
+Number of Observations Read        19
+Number of Observations Used        19
+
+                            The GLM Procedure                             
+               Dependent Variable: height Height in inches                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       100.23158    100.23158      4.70    0.0446
+Error                  17       362.20000     21.30588                    
+Corrected Total        18       462.43158                                 
+
+R-Square  Coeff Var  Root MSE  Height in inches Mean
+--------  ---------  --------  ---------------------
+0.216749    7.52732  4.615830              61.321053
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Sex              1  100.23158    100.23158      4.70    0.0446
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Sex              1    100.23158    100.23158      4.70    0.0446
+
+       Means for Effect: Gender       
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+F         58.90000   4.49361         9
+M         63.50000   4.72182        10
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   0.0010    0.9755
+
+  Welch's ANOVA   
+
+ F Value    Pr > F
+--------  --------
+  4.7304    0.0441
+
+                                          THIS IS FOR TTEST OF HEIGHT AND SEX
+                                                     Levene's test
+
+"Null hypothesis: There is no difference in means"
+                         The TTEST Procedure                          
+                     Variable:  Height in inches                      
+
+Gender             N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+F                  9   58.9000    4.4936    1.4979   52.5000   64.0000
+M                 10   63.5000    4.7218    1.4932   55.8000   70.5000
+Diff (1-2)             -4.6000                                        
+
+Gender      Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+F                 55.4459   58.9000        62.3541            3.0352    4.4936            8.6087
+M                 60.1222   63.5000        66.8778            3.2478    4.7218            8.6202
+Diff (1-2)        -9.0746   -4.6000        -0.1254            3.4637    4.6158            6.9198
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            17     -2.17    0.0446
+Satterthwaite  Unequal        16.9     -2.17    0.0441
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.10    0.8996

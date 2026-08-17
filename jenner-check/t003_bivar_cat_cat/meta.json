@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bivar_cat_cat",
+  "source_file": "EDA_Program3.sas",
+  "source_blob_sha": "396ece2c77e83928fd6a6e4de8435324d8a7903d",
+  "source_commit": "788b7f08daccec42195192d851687f89a5918be3",
+  "notes": "The %BIVAR_CAT_CAT macro (PROC REPORT roadmap text + PROC SORT + PROC FREQ crosstab with CHISQ) run against sashelp.cars TYPE x ORIGIN, matching the repo's own built-in test call. Included the CHI DATALINES step the macro's PROC REPORT depends on (same DATALINES text as the source file's own CHI dataset), since the bundle must stand alone; no data substitution needed for the analysis itself."
+}

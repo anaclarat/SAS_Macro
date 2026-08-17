@@ -1,0 +1,33 @@
+                                 BIVARIATE ANALYSIS OF MPG_Highway AND Weight FOR TEST
+
+Null hypothesis: there is no association between variables.                                                                                                     
+1.Normal distribution for both variables for pearson                                                                                                            
+2.homoscedasticity assumes that data is equally distributed about the regression line.                                                                          
+3.Linear:                                                                                                                                                       
+Linear: pearson                                                                                                                                                 
+Monotonically related (not normal): spearman kendall hoeffding
+                                     CORRELATION OF MPG_Highway AND Weight FOR TEST
+
+                    The CORR Procedure
+          2 Variables:    Highway miles per gallon   Weight in pounds
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Highway miles per gallon       100    27.50000    4.02141    2750.00000    17.00000    33.00000
+Weight in pounds               100  3495.00000  586.55991  349500.00000  2735.00000  5260.00000
+   Pearson Correlation Coefficients, N = 100
+          Prob > |r| under H0: Rho=0
+            MPG_Highway    Weight
+--------  --------  --------
+MPG_Highway   1.00000  -0.65684
+              .       <.0001
+Weight    -0.65684   1.00000
+            <.0001      .
+   Spearman Correlation Coefficients, N = 100
+          Prob > |r| under H0: Rho=0
+            MPG_Highway    Weight
+--------  --------  --------
+MPG_Highway   1.00000  -0.47886
+              .       <.0001
+Weight    -0.47886   1.00000
+            <.0001      .

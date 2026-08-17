@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_bivar_cont_cont",
+  "source_file": "EDA_Program3.sas",
+  "source_blob_sha": "396ece2c77e83928fd6a6e4de8435324d8a7903d",
+  "source_commit": "788b7f08daccec42195192d851687f89a5918be3",
+  "notes": "The %BIVAR_CONT_CONT macro (PROC REPORT roadmap text + PROC CORR with Pearson/Spearman) run against sashelp.cars MPG_Highway x Weight, matching the repo's own built-in test call. Included the CORR DATALINES step the macro's PROC REPORT depends on (same text as the source file's own CORR dataset)."
+}
