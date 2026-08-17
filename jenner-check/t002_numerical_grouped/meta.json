@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_numerical_grouped",
+  "source_file": "EDA_Program3.sas",
+  "source_blob_sha": "396ece2c77e83928fd6a6e4de8435324d8a7903d",
+  "source_commit": "788b7f08daccec42195192d851687f89a5918be3",
+  "notes": "The %NUMERICAL macro's grouped branch (CLASS-conditioned PROC MEANS + PROC SORT + SGPLOT VBOX + SGPANEL HISTOGRAM) run against sashelp.cars INVOICE grouped by TYPE, matching the repo's own built-in test call. No data substitution -- sashelp.cars is the dataset the author tests against."
+}

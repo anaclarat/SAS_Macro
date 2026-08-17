@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T10:41:00Z",
+  "_captured_run_id": "r_94fa8908d8a044c7ae064f9f3dadc425",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REPORT data=CHI",
+    "NOTE: PROC SORT data=test",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

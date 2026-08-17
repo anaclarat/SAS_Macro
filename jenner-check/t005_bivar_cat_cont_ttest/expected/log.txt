@@ -1,0 +1,126 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA TESTT
+
+NOTE: Processing inline DATALINES (13 lines)
+
+NOTE: Read 13 rows from DATALINES.
+NOTE: Wrote TESTT (13 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA LEVENE
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote LEVENE (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SHAPIRO
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote SHAPIRO (6 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA TESTT1
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote TESTT1 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA TEST1
+
+
+NOTE: Read 19 rows from SASHELP.class.
+NOTE: Wrote TEST1 (19 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to BIVARIATE ANALYSIS OF SEX AND HEIGHT FOR TEST1.
+NOTE: PROC SORT data=TEST1
+
+NOTE: Read 19 rows from TEST1.
+NOTE: Wrote TEST1 (19 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to BIVARIATE ANALYSIS OF SEX AND HEIGHT FOR TEST1.
+NOTE: PROC SORT data=TEST1
+
+NOTE: Read 19 rows from TEST1.
+NOTE: Wrote TEST1 (19 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset OUT_SEX_HEIGHT has 3 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SGPLOT data=TEST1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=TEST1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SQL 
+
+NOTE: Macro variable LEVELS =        2
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to T-test - Road map:.
+NOTE: PROC REPORT data=TESTT
+
+NOTE: PROC REPORT output 13 observations with 1 variables.
+
+NOTE: Read 13 rows from TESTT.
+NOTE: Wrote (console) (13 rows, 1 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to THIS IS FOR NORMALITY CHECK OF HEIGHT AND SEX.
+NOTE: PROC REPORT data=SHAPIRO
+
+NOTE: PROC REPORT output 6 observations with 1 variables.
+
+NOTE: Read 6 rows from SHAPIRO.
+NOTE: Wrote (console) (6 rows, 1 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Option TITLE changed to THIS IS FOR VARIANCE CHECK OF HEIGHT AND SEX.
+NOTE: Option TITLE2 changed to Levene's test.
+NOTE: PROC REPORT data=LEVENE
+
+NOTE: PROC REPORT output 3 observations with 1 variables.
+
+NOTE: Read 3 rows from LEVENE.
+NOTE: Wrote (console) (3 rows, 1 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=TEST1
+
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: Option TITLE changed to THIS IS FOR TTEST OF HEIGHT AND SEX.
+NOTE: Option TITLE2 changed to Levene's test.
+NOTE: PROC REPORT data=TESTT1
+
+NOTE: PROC REPORT output 1 observations with 1 variables.
+
+NOTE: Read 1 rows from TESTT1.
+NOTE: Wrote (console) (1 rows, 1 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TTEST data=TEST1
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

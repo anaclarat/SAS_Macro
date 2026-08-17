@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T10:47:00Z",
+  "_captured_run_id": "r_1e3aabea90014f1b99a4a246ab3716c5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: PROC SQL ",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC GLM data=TEST1",
+    "NOTE: PROC TTEST data=TEST1"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

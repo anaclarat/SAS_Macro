@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T10:38:00Z",
+  "_captured_run_id": "r_788cfde953344b048f1d0a2e280db7b4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: PROC SORT data=test",
+    "NOTE: PROC SGPLOT data=test",
+    "NOTE: PROC SGPANEL data=test",
+    "NOTE: PROC SGPANEL output written to: ./ods_output/sgpanel.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

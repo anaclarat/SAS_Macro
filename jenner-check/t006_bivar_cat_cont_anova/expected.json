@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T10:52:00Z",
+  "_captured_run_id": "r_ee4f1735e25e4b078bc7c5179d660fcb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: PROC SQL ",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC GLM data=test",
+    "NOTE: ODS plot written: glm_lsmeans_TYPE.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T10:43:00Z",
+  "_captured_run_id": "r_001a74ad47044cf6a787dadc4302b1b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REPORT data=corr",
+    "NOTE: PROC CORR data=test",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

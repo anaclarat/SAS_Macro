@@ -1,0 +1,483 @@
+                                    BIVARIATE ANALYSIS OF TYPE AND INVOICE FOR TEST
+                                            RELATION BETWEEN INVOICE AND TYPE
+
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : Invoice Invoice price
+
+                                  N                                                                                                                                                                  CL for Mean    CL for Mean
+        Vehicle type            Obs              N         N Miss        Minimum  Lower Quartile         Median           Mean  Upper Quartile        Maximum  Quartile Range  Coeff of Variation      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        SUV                      12             12              0       24997.00        26832.00       31657.50       31746.25        35520.00       40171.00         8688.00               16.30       28458.99       35033.51
+        Sedan                    66             66              0       17472.00        20378.00       23263.00       23279.11        26335.00       29079.00         5957.00               14.40       22454.95       24103.27
+        Sports                   12             12              0       32029.00        37081.50       41718.50       41333.50        44400.00       51187.00         7318.50               13.45       37801.87       44865.13
+        Truck                     2              2              0       27741.00        27741.00       27849.00       27849.00        27957.00       27957.00          216.00                0.55       26476.73       29221.27
+        Wagon                     8              8              0       19580.00        21282.50       22510.50       22319.12        23244.00       24899.00         1961.50                7.48       20923.26       23714.99
+        -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                    Anova - Roadmap
+
+One-way ANOVA Assumptions                                                                                                    
+In order to run a one-way ANOVA the following assumptions must be met:                                                       
+                                                                                                                             
+1.The response of interest is continuous and normally distributed for each treatment group:                                  
+	Normality test: PROC UNIVARIATE NORMAL and QQPlot for each group.                                                           
+2.Treatment groups are independent of one another. Experimental units only receive one treatment,and they do not overlap.    
+3.There are no major outliers.                                                                                               
+4.A check for unequal variances will help determine which version of a one-way ANOVA is most appropriate                     
+(Levene's test, Null hypothesis: variances are equal between groups):                                                        
+     A .If variances are equal, then the assumptions of a standard one-way ANOVA are met.                                    
+     B. If variances are unequal, then a Welch's one-way ANOVA is appropriate.
+                                    THIS IS FOR NORMALITY CHECK OF INVOICE AND TYPE
+
+Null hypothesis: sample has a normal distribution                                                                                           
+CLT :                                                                                                                                       
+    a.If it looks normal and each group have more than 30 observations                                                                      
+    b.If moderately skewed, each group must have more than 100 observations                                                                 
+	*rule of thumb: If skewness is between -1 and -0.5 or between 0.5 and 1, the distribution is moderately skewed.                            
+	*if the sample size is over 2000, the Kolmgorov test should be used. If the sample size is less than 2000, the Shapiro test is better.
+                        Vehicle type=SUV
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Invoice  (Invoice price)
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                    31746.250000    Sum Observations       380955.000000
+Std Deviation            5173.778787    Variance              26767986.931818
+Skewness                    0.361234    Kurtosis                   -1.064403
+Uncorrected SS        12388340525.000000    Corrected SS          294447856.250000
+Coeff Variation            16.297291    Std Error Mean           1493.541288
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      31746.250000  Std Deviation      5173.778787
+Median    31657.500000  Variance       26767986.931818
+Mode                 .  Range             15174.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      24997.000000
+1%          24997.000000
+5%          24997.000000
+10%         26215.000000
+25% Q1      26832.000000
+50% Median  31657.500000
+75% Q3      35520.000000
+90%         39327.000000
+95%         40171.000000
+99%         40171.000000
+100% Max    40171.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+24997.000000         9  32931.000000         8
+26215.000000        11  33954.000000        12
+26223.000000        10  37086.000000         2
+27441.000000         1  39327.000000         7
+29295.000000         3  40171.000000         4
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.934280325  0.427694801
+Kolmogorov-Smirnov  0.130665192  0.970089615
+Anderson-Darling    0.291273827      0.15
+Cramer-von Mises    0.038543671  0.947486035
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.25569    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+
+                        Vehicle type=Sedan
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Invoice  (Invoice price)
+
+                                                        Moments
+
+N                                 66    Sum Weights                       66
+Mean                    23279.106061    Sum Observations      1536421.000000
+Std Deviation            3352.549001    Variance              11239584.803963
+Skewness                    0.028256    Kurtosis                   -1.163321
+Uncorrected SS        36497080425.000000    Corrected SS          730573012.257576
+Coeff Variation            14.401537    Std Error Mean            412.670255
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      23279.106061  Std Deviation      3352.549001
+Median    23263.000000  Variance       11239584.803963
+Mode                 .  Range             11607.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      17472.000000
+1%          17472.000000
+5%          18189.000000
+10%         18849.000000
+25% Q1      20378.000000
+50% Median  23263.000000
+75% Q3      26335.000000
+90%         27871.000000
+95%         28488.000000
+99%         29079.000000
+100% Max    29079.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+17472.000000        61  28392.000000        35
+17806.000000        23  28488.000000        22
+18027.000000        66  28737.000000        42
+18189.000000         5  28831.000000        16
+18243.000000        48  29079.000000        56
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.956628052  0.021437526
+Kolmogorov-Smirnov  0.080819883  0.75108164
+Anderson-Darling    0.709418119      0.05
+Cramer-von Mises    0.093732353  0.617945575
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  56.41091    Pr > |t|    <.0001
+                                    Sign           M        33    Pr >= |M|   <.0001
+                                    Signed Rank    S    1105.5    Pr >= |S|   <.0001
+
+
+                        Vehicle type=Sports
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Invoice  (Invoice price)
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                    41333.500000    Sum Observations       496002.000000
+Std Deviation            5558.384110    Variance              30895633.909091
+Skewness                    0.032482    Kurtosis                   -0.343568
+Uncorrected SS        20841350640.000000    Corrected SS          339851973.000000
+Coeff Variation            13.447649    Std Error Mean           1604.567281
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      41333.500000  Std Deviation      5558.384110
+Median    41718.500000  Variance       30895633.909091
+Mode                 .  Range             19158.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      32029.000000
+1%          32029.000000
+5%          32029.000000
+10%         34705.000000
+25% Q1      37081.500000
+50% Median  41718.500000
+75% Q3      44400.000000
+90%         48219.000000
+95%         51187.000000
+99%         51187.000000
+100% Max    51187.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+32029.000000        11  43093.000000        10
+34705.000000         6  44210.000000         5
+35730.000000         7  44590.000000         1
+38433.000000        12  48219.000000         3
+40369.000000         8  51187.000000         9
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.984077912  0.995060645
+Kolmogorov-Smirnov  0.112314198  0.993706823
+Anderson-Darling    0.141735147      0.15
+Cramer-von Mises    0.021240087  0.997246167
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   25.7599    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+
+                        Vehicle type=Truck
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Invoice  (Invoice price)
+
+                                                        Moments
+
+N                                  2    Sum Weights                        2
+Mean                    27849.000000    Sum Observations        55698.000000
+Std Deviation             152.735065    Variance                23328.000000
+Skewness                           .    Kurtosis                           .
+Uncorrected SS        1551156930.000000    Corrected SS            23328.000000
+Coeff Variation             0.548440    Std Error Mean            108.000000
+
+            Basic Statistical Measures             
+
+Location                Variability                
+--------  ------------  -------------  ------------
+Mean      27849.000000  Std Deviation    152.735065
+Median    27849.000000  Variance       23328.000000
+Mode                 .  Range            216.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      27741.000000
+1%          27741.000000
+5%          27741.000000
+10%         27741.000000
+25% Q1      27741.000000
+50% Median  27849.000000
+75% Q3      27957.000000
+90%         27957.000000
+95%         27957.000000
+99%         27957.000000
+100% Max    27957.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+27741.000000         2  27741.000000         2
+27957.000000         1  27957.000000         1
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.984077912  0.995060645
+Kolmogorov-Smirnov  0.112314198  0.993706823
+Anderson-Darling    0.141735147      0.15
+Cramer-von Mises    0.021240087  0.997246167
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  257.8611    Pr > |t|    0.0025
+                                    Sign           M         1    Pr >= |M|   0.5000
+                                    Signed Rank    S       1.5    Pr >= |S|   0.5000
+
+
+                        Vehicle type=Wagon
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Invoice  (Invoice price)
+
+                                                        Moments
+
+N                                  8    Sum Weights                        8
+Mean                    22319.125000    Sum Observations       178553.000000
+Std Deviation            1669.658942    Variance              2787760.982143
+Skewness                   -0.256863    Kurtosis                    0.054324
+Uncorrected SS        4004661053.000000    Corrected SS          19514326.875000
+Coeff Variation             7.480844    Std Error Mean            590.313580
+
+             Basic Statistical Measures              
+
+Location                Variability                  
+--------  ------------  -------------  --------------
+Mean      22319.125000  Std Deviation     1669.658942
+Median    22510.500000  Variance       2787760.982143
+Mode                 .  Range             5319.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      19580.000000
+1%          19580.000000
+5%          19580.000000
+10%         19580.000000
+25% Q1      21282.500000
+50% Median  22510.500000
+75% Q3      23244.000000
+90%         24899.000000
+95%         24899.000000
+99%         24899.000000
+100% Max    24899.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+19580.000000         7  22167.000000         4
+20587.000000         2  22854.000000         8
+21978.000000         5  22913.000000         1
+22167.000000         4  23575.000000         3
+22854.000000         8  24899.000000         6
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.976802362  0.945389243
+Kolmogorov-Smirnov  0.169056334  0.948395721
+Anderson-Darling    0.191359693      0.15
+Cramer-von Mises    0.03185176  0.97733219
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  37.80893    Pr > |t|    <.0001
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+                                THIS IS FOR ANOVA AND VARIANCE CHECK OF INVOICE AND TYPE
+                                                     Levene's test
+
+Null hypothesis: equal variances                                                                                             
+   a.If variances are equal, then a pooled t-test is appropriate                                                             
+   b.If variances are unequal, then a Satterthwaite (also known as Welch's) t-test is appropriate
+               The GLM Procedure                
+            Class Level Information             
+
+Class       Levels  Values                      
+--------  --------  ----------------------------
+Type             5  Sedan Sports SUV Truck Wagon
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+                               The GLM Procedure                                
+                   Dependent Variable: invoice Invoice price                    
+
+Source                 DF    Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ----------------  ---------------  --------  --------
+Model                   4  3798785860.20742  949696465.05186     65.17    <.0001
+Error                  95  1384410496.38258   14572742.06719                    
+Corrected Total        99  5183196356.59000                                     
+
+R-Square  Coeff Var     Root MSE  Invoice price Mean
+--------  ---------  -----------  ------------------
+0.732904   14.41828  3817.426105        26476.290000
+
+Source          DF         Type I SS      Mean Square   F Value    Pr > F
+--------  --------  ----------------  ---------------  --------  --------
+Type             4  3798785860.20742  949696465.05186     65.17    <.0001
+
+Source          DF       Type III SS      Mean Square   F Value    Pr > F
+--------  --------  ----------------  ---------------  --------  --------
+Type             4  3798785860.20742  949696465.05186     65.17    <.0001
+
+      Means for Effect: Vehicle type       
+
+Level            Mean     Std Dev         N
+--------  -----------  ----------  --------
+Sedan     23279.10606  3352.54900        66
+Sports    41333.50000  5558.38411        12
+SUV       31746.25000  5173.77879        12
+Truck     27849.00000   152.73506         2
+Wagon     22319.12500  1669.65894         8
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   4.6400    0.0018
+
+  Welch's ANOVA   
+
+ F Value    Pr > F
+--------  --------
+ 63.2589    <.0001
+
+              Least Squares Means for Vehicle type               
+
+Vehicle type  Invoice price LSMEAN  Standard Error  LSMEAN Number
+------------  --------------------  --------------  -------------
+Sedan                   23279.1061        469.8927              1
+Sports                  41333.5000       1101.9960              2
+SUV                     31746.2500       1101.9960              3
+Truck                   27849.0000       2699.3279              4
+Wagon                   22319.1250       1349.6639              5
+
+       Least Squares Means for effect Vehicle type        
+           Pr > |t| for H0: LSMean(i)=LSMean(j)           
+
+i/j              1         2         3         4         5
+--------  --------  --------  --------  --------  --------
+1                     <.0001    <.0001    0.4586    0.9620
+2           <.0001              <.0001    0.0001    <.0001
+3           <.0001    <.0001              0.6691    <.0001
+4           0.4586    0.0001    0.6691              0.3613
+5           0.9620    <.0001    <.0001    0.3613          

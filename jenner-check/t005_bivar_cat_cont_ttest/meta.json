@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_bivar_cat_cont_ttest",
+  "source_file": "EDA_Program3.sas",
+  "source_blob_sha": "396ece2c77e83928fd6a6e4de8435324d8a7903d",
+  "source_commit": "788b7f08daccec42195192d851687f89a5918be3",
+  "notes": "The %BIVAR_CAT_CONT macro's 2-level branch (PROC MEANS, SGPLOT, PROC SQL level-count, PROC REPORT roadmaps, PROC UNIVARIATE with QQPLOT, PROC GLM with Levene/Welch, PROC TTEST) run against sashelp.class HEIGHT by SEX (2 levels -> exercises the T-test path), matching the repo's own built-in test call. Included the TESTT/LEVENE/SHAPIRO/TESTT1 DATALINES roadmap datasets the macro's PROC REPORT steps depend on, same text as the source file's own datasets."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_bivar_cat_cont_anova",
+  "source_file": "EDA_Program3.sas",
+  "source_blob_sha": "396ece2c77e83928fd6a6e4de8435324d8a7903d",
+  "source_commit": "788b7f08daccec42195192d851687f89a5918be3",
+  "notes": "The full %BIVAR_CAT_CONT macro (unmodified %IF/%ELSE branching) called with sashelp.cars TYPE (5 levels) x INVOICE, naturally taking the >2-level ANOVA branch (PROC GLM with Levene/Welch/LSMEANS+Tukey), matching the repo's own built-in test call. Included the TEST_ANOVA/LEVENE/SHAPIRO DATALINES roadmap datasets the macro's PROC REPORT steps depend on, same text as the source file's own datasets."
+}

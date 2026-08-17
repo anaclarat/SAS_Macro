@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_categorical",
+  "source_file": "EDA_Program3.sas",
+  "source_blob_sha": "396ece2c77e83928fd6a6e4de8435324d8a7903d",
+  "source_commit": "788b7f08daccec42195192d851687f89a5918be3",
+  "notes": "The %CATEGORICAL macro (univariate categorical analysis: PROC FREQ + SGPLOT bar chart) run against sashelp.cars TYPE, matching the repo's own built-in test call at the bottom of EDA_Program3.sas. No data substitution needed -- sashelp.cars is the same dataset the author tests against."
+}
